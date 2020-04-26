@@ -38,7 +38,7 @@ Code and text editors:
 
 ## Compiling the document
 
-If you have an editor that has built-in compiling tools, you can likely work with those. `latexmk` should work everywhere, and you can always define you own recipe.
+If you have an editor that has built-in compiling tools, you can likely work with those. `latexmk` should work everywhere, and you can always define your own recipe.
 
 Compiling from the command line:
  1. `pdflatex main.tex`
