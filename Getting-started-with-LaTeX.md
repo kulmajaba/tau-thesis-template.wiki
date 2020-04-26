@@ -2,7 +2,11 @@ To start creating LaTeX documents using this template, you'll need at least a Te
 
 There are different ways to compile the PDF, using a command prompt or a terminal, dedicated software or having the editor do it for you. Some of these use latexmk which requires Perl (already installed if you have Unix or macOS)
 
-## Windows
+There are also different editors and everyone has their preference. Your editor choice will also affect how you compile the porject. More on the subject in [Editors](#editors)
+
+## Installation
+
+### Windows
 
 If you're using latexmk to compile, install Perl: https://www.perl.org/get.html
 
@@ -14,11 +18,36 @@ Install the latest MikTeX version: https://miktex.org/
 
 Run the MikTeX console once as administrator, make sure "install packages on the fly" is selected if you want that behaviour.
 
-## macOS
+### macOS
 
 If you're using latexmk to compile, verify that Perl is installed: `perl -v`
 
 Advanced users might want to look at distribution options, but MacTeX is solid: http://www.tug.org/mactex/
+
+## Editors
+
+There are (mostly) three types, TeX- or LaTeX-specific editors, plain text editors and more extensive text or code editors. Depending on which editor you choose, how you compile the document will be different.
+
+TeX-specific:
+* TeXworks, bundled with MikTeX. Plain text editor with LaTeX building tools but limited customizability.
+* Texmaker, a more extensive editor with limited syntax highlighting, PDF preview and more customization options.
+
+Code and text editors:
+* Sublime text, an extensible editor with a lot of capability. Syntax highlighting is available and some LaTeX tools exist for better workflow, such as LaTeXTools
+* Visual Studio Code, an extensible editor, again with a lot of capability. Syntax highlighting is available and extensions such as the LaTeX workshop exist to help with the workflow. The author's weapon of choice.
+
+## Compiling the document
+
+If you have an editor that has built-in compiling tools, you can likely work with those. `latexmk` should work everywhere, and you can always define you own recipe.
+
+Compiling from the command line:
+ 1. `pdflatex main.tex`
+ 2. `makeindex main.tex`
+ 3. `biber main`
+ 4. `pdflatex main.tex`
+ 5. `pdflatex main.tex`
+
+The difference to most build recipes is this template uses biber (with BibLatex) instead of BibTeX.
 
 ## Troubleshooting
 
