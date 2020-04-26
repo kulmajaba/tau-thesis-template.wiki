@@ -1,0 +1,5 @@
+* Class - a file defining a document class, its packages and related styles and configurations. Denoted by the `.cls` filetype. In this template, `tauthesis.cls` provides most of the styling and formatting for the document.
+* Command - a command preceded by a backslash, which defines some action that is done during compilation. For example `\chapter{Introduction}` is a command that adds the defined chapter header. See [Understanding commands](https://github.com/kulmajaba/tau-thesis-template/wiki/Understanding-commands)
+* Environment - Similar to a command, an environment defines a block that the action is done on. For example `\begin{figure}` opens a figure environment that `\end{figure}` closes.
+* LaTeX - A document preparation system used for writing documents, specifically scientific papers, theses and similar publications. Pronounciation: /ˈlɑːtɛx/, la-tekh or /ˈleɪtɛx/, lay-tekh
+* TeX - A typesetting system used by LaTeX, originally created for typesetting mathematical or other formulae. Pronounciation: /tɛx, tekh
