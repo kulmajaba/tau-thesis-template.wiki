@@ -1,6 +1,6 @@
 Welcome to the Tau Thesis Template wiki!
 
-If you're just starting out, you might want to check out [Getting started with LaTeX](https://github.com/kulmajaba/tau-thesis-template/wiki/Getting-started-with-LaTeX)
+If you're just starting out, you might want to check out [Getting started with LaTeX](https://github.com/kulmajaba/tau-thesis-template/wiki/Getting-started-with-LaTeX:-Installation-and-compilation)
 
 Excellent external resources for LaTeX users include [The LaTeX Wikibook](https://en.wikibooks.org/wiki/LaTeX) and [Overleaf's LaTeX Guide](https://www.overleaf.com/learn/latex/Main_Page)
 
