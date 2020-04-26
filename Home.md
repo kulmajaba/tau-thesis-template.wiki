@@ -1,5 +1,7 @@
 Welcome to the Tau Thesis Template wiki!
 
+If you're just starting out, you might want to check out [Getting started with LaTeX](https://github.com/kulmajaba/tau-thesis-template/wiki/Getting-started-with-LaTeX)
+
 The purpose of this wiki is to document the most common use cases for the thesis template. Use cases include:
 * Basic writing
 * Adding items to the bibliography and referring to them
