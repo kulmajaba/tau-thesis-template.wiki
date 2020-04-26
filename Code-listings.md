@@ -4,4 +4,4 @@ A common fix is to replace the letter ä with a and umlaut and do the same for a
 
 Other options that exist in the LaTeX space require a lot more setup, so for now a workaround has been employed. Any comments in the code (denoted by `//` in many languages) are escaped back to latex, allowing nordic letters in them. The code itself is not, so special characters inside the code will cause an error during build.
 
-Issue #7 tracks the process of replacing the listings package with something more modern.
+[Issue #7](https://github.com/kulmajaba/tau-thesis-template/issues/7) tracks the process of replacing the listings package with something more modern.
