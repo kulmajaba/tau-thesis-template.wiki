@@ -32,7 +32,7 @@ Save the file and now LaTeX workshop watches the files inside the tex folder.
 LaTeX Workshop will try to build automatically if it notices a file has changed, but sometimes this is undesirable. To disable auto builds:
 
 ```json
-"latex-workshop.latex.autoBuild.run": "never"
+"latex-workshop.latex.autoBuild.run": "never",
 ```
 
 #### Aux files
@@ -41,54 +41,54 @@ LaTeX workshop creates a lot of aux files in the project folder. You can hide th
 
 ```json
 "files.exclude": {
-    "*.aux": true,
-    "*.bbl": true,
-    "*.bcf": true,
-    "*.blg": true,
-    "*.fdb_latexmk": true,
-    "*.fls": true,
-    "*.glg": true,
-    "*.glo": true,
-    "*.gls": true,
-    "*.ist": true,
-    "*.lof": true,
-    "*.lol": true,
-    "*.lot": true,
-    "*.out": true,
-    "*.run.xml": true,
-    "*.synctex": true,
-    "*.synctex(busy)": true,
-    "*.synctex.gz": true,
-    "*.toc": true,
-    "*.xmpi":true
-  },
+  "*.aux": true,
+  "*.bbl": true,
+  "*.bcf": true,
+  "*.blg": true,
+  "*.fdb_latexmk": true,
+  "*.fls": true,
+  "*.glg": true,
+  "*.glo": true,
+  "*.gls": true,
+  "*.ist": true,
+  "*.lof": true,
+  "*.lol": true,
+  "*.lot": true,
+  "*.out": true,
+  "*.run.xml": true,
+  "*.synctex": true,
+  "*.synctex(busy)": true,
+  "*.synctex.gz": true,
+  "*.toc": true,
+  "*.xmpi":true
+},
 ```
 
 "Clean up auxiliary files" is a command run from either the command palette (Ctrl+Shift+P) or via the shortcut, Ctrl+Alt+C, to clean up the folder and make sure the next build starts from scratch (important when e.g. the template is changed). You can define the filetypes to make sure all of the aux files are removed:
 
 ```json
 "latex-workshop.latex.clean.fileTypes": [
-    "*.aux",
-    "*.bbl",
-    "*.bcf",
-    "*.blg",
-    "*.idx",
-    "*.ind",
-    "*.lof",
-    "*.lol",
-    "*.lot",
-    "*.out",
-    "*.toc",
-    "*.acn",
-    "*.acr",
-    "*.alg",
-    "*.glg",
-    "*.glo",
-    "*.gls",
-    "*.ist",
-    "*.fls",
-    "*.log",
-    "*.fdb_latexmk",
-    "*.run.xml"
-  ]
+  "*.aux",
+  "*.bbl",
+  "*.bcf",
+  "*.blg",
+  "*.idx",
+  "*.ind",
+  "*.lof",
+  "*.lol",
+  "*.lot",
+  "*.out",
+  "*.toc",
+  "*.acn",
+  "*.acr",
+  "*.alg",
+  "*.glg",
+  "*.glo",
+  "*.gls",
+  "*.ist",
+  "*.fls",
+  "*.log",
+  "*.fdb_latexmk",
+  "*.run.xml"
+]
 ```
