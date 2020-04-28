@@ -27,6 +27,14 @@ Paste the following bit to settings.json:
 
 Save the file and now LaTeX workshop watches the files inside the tex folder.
 
+#### Disabling autobuild
+
+LaTeX Workshop will try to build automatically if it notices a file has changed, but sometimes this is undesirable. To disable auto builds:
+
+```json
+"latex-workshop.latex.autoBuild.run": "never"
+```
+
 #### Aux files
 
 LaTeX workshop creates a lot of aux files in the project folder. You can hide them from VS Code's explorer:
