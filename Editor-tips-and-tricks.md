@@ -35,7 +35,7 @@ LaTeX Workshop will try to build automatically if it notices a file has changed,
 "latex-workshop.latex.autoBuild.run": "never"
 ```
 
-#### Aux files
+### Aux files
 
 LaTeX workshop creates a lot of aux files in the project folder. You can hide them from VS Code's explorer:
 
