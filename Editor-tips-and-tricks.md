@@ -22,7 +22,7 @@ One of the most useful changes for this template is defining watch folders. By d
 
 Paste the following bit to settings.json:
 ```json
-  "latex-workshop.latex.texDirs": ["tex"],
+"latex-workshop.latex.texDirs": ["tex"],
 ```
 
 Save the file and now LaTeX workshop watches the files inside the tex folder.
