@@ -1,8 +1,10 @@
-To start creating LaTeX documents using this template, you'll need at least a TeX distribution (which compiles the PDF) and an editor (which can be LaTeX-specific, a simple text editor or a code editor).
+The easiest way to get started with the template is to use an online editor like [Overleaf](https://www.overleaf.com/), but installing the LaTeX environment locally has some benefits (you can deal with backups and version history however you like, no need for internet connection).
+
+To start creating documents using this template, you'll need at least a TeX distribution (which compiles the PDF) and an editor (which can be LaTeX-specific, a simple text editor or a code editor).
 
 There are different ways to compile the PDF, using a command prompt or a terminal, dedicated software or having the editor do it for you. Some of these use latexmk which requires Perl (already installed if you have Unix or macOS)
 
-There are also different editors and everyone has their preference. Your editor choice will also affect how you compile the porject. More on the subject in [Editors](#editors)
+There are also different editors and everyone has their preference. Your editor choice will also affect how you compile the project. More on the subject in [Editors](#editors)
 
 ## Installation
 
@@ -22,7 +24,7 @@ Run the MikTeX console once as administrator, make sure "install packages on the
 
 If you're using latexmk to compile, verify that Perl is installed: `perl -v`
 
-Advanced users might want to look at distribution options, but MacTeX is solid: http://www.tug.org/mactex/
+Advanced users might want to look at distribution options, but if you just want to start writing, MacTeX is solid: http://www.tug.org/mactex/
 
 ## Editors
 
